@@ -2,7 +2,7 @@ const Hero = () => {
 
 
     return (
-        <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <section className="relative min-h-screen flex items-center pt-20 overflow-hidden p-4 m-4">
         <div className="absolute inset-0 z-0">
             <div className="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent z-10"></div>
             <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&amp;fit=crop&amp;q=80&amp;w=2072" alt="Electric Car" className="w-full h-full object-cover" />

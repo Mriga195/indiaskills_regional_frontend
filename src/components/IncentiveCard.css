@@ -1,0 +1,19 @@
+.hoverCard:hover {
+    background-color: black;
+}
+
+.hoverCard:hover h4 {
+    color: white;
+}
+
+.hoverCard:hover .money {
+    color: rgb(62, 145, 62);
+}
+
+.hoverCard:hover .perKwh {
+    color: rgb(147, 213, 147);
+}
+
+.hoverCard:hover .list {
+    color: white
+}

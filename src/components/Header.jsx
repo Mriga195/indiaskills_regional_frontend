@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import "./Header.css"
 
 const Header = () => {
@@ -17,11 +18,11 @@ const Header = () => {
                 </div>
             </div>
             <div className="hidden md:flex items-center gap-8 font-medium text-slate-600">
-                <a href="file:///Users/amit/Documents/TechInstinct/IS2025-2026/RegionalLevel/North-East/Mediafiles/ModuleC-static-design.html#" className="hover:text-green-600 transition-colors">Home</a>
+                <Link to={"/"}  className="hover:text-green-600 transition-colors">Home</Link>
                 <a href="file:///Users/amit/Documents/TechInstinct/IS2025-2026/RegionalLevel/North-East/Mediafiles/ModuleC-static-design.html#incentives" className="hover:text-green-600 transition-colors">Subsidies</a>
                 <a href="file:///Users/amit/Documents/TechInstinct/IS2025-2026/RegionalLevel/North-East/Mediafiles/ModuleC-static-design.html#charging" className="hover:text-green-600 transition-colors">Charging</a>
                 <a href="file:///Users/amit/Documents/TechInstinct/IS2025-2026/RegionalLevel/North-East/Mediafiles/ModuleC-static-design.html#benefits" className="hover:text-green-600 transition-colors">Benefits</a>
-                <button className="bg-green-600 text-white px-6 py-2.5 rounded-full font-bold shadow-xl shadow-green-200 hover:bg-green-700 transition-all active:scale-95">Register EV</button>
+                <Link to={"/form"} className="bg-green-600 text-white px-6 py-2.5 rounded-full font-bold shadow-xl shadow-green-200 hover:bg-green-700 transition-all active:scale-95">Register EV</Link>
             </div>
         </div>
     </nav>
